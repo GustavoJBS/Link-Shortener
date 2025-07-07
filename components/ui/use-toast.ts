@@ -16,8 +16,6 @@ interface CustomToastProps extends ToastComponentProps {
   variant?: "default" | "destructive" | "success";
 }
 
-type ToastsMap = Map<string, CustomToastProps>
-
 type State = {
   toasts: CustomToastProps[]
 }

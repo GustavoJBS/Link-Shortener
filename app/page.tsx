@@ -229,7 +229,7 @@ export default function HomePage() {
           ) : !user ? (
             <p className="text-gray-600">Sign in to see your shortened links.</p>
           ) : userLinks.length === 0 ? (
-            <p className="text-gray-600">You haven't shortened any links yet. Start by entering a URL above!</p>
+            <p className="text-gray-600">You haven&apos;t shortened any links yet. Start by entering a URL above!</p>
           ) : (
             <div className="grid grid-cols-1 gap-4">
               {userLinks.map((link) => (
