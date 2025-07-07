@@ -24,7 +24,7 @@ function AuthStatus() {
           </span>
           <button
             onClick={signOutUser}
-            className="px-4 py-2 bg-red-500 text-white rounded-lg shadow-md hover:bg-red-600 transition duration-300 ease-in-out text-sm md:text-base"
+            className="cursor-pointer px-4 py-2 bg-red-500 text-white rounded-lg shadow-md hover:bg-red-600 transition duration-300 ease-in-out text-sm md:text-base"
           >
             Sign Out
           </button>
@@ -33,7 +33,7 @@ function AuthStatus() {
         // If no user is logged in, display a Sign In with Google button
         <button
           onClick={signInWithGoogle}
-          className="px-4 py-2 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 transition duration-300 ease-in-out text-sm md:text-base"
+          className="cursor-pointer px-4 py-2 bg-blue-600 text-white rounded-lg shadow-md hover:bg-blue-700 transition duration-300 ease-in-out text-sm md:text-base"
         >
           Sign In with Google
         </button>

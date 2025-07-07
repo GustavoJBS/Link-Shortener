@@ -1,7 +1,8 @@
 // app/layout.tsx
 import './globals.css';
-import { AuthUserProvider } from '../context/AuthContext'; // This is a Client Component
+import { AuthUserProvider } from '../context/AuthContext';
 import { Inter } from 'next/font/google';
+import { Toaster } from '@/components/ui/toaster'; // Import Toaster
 
 const inter = Inter({ subsets: ['latin'] });
 
@@ -18,9 +19,10 @@ export default function RootLayout({
   return (
     <html lang="en" className={inter.className}>
       <body>
-        <AuthUserProvider> {/* AuthUserProvider is a client component */}
+        <AuthUserProvider>
           {children}
         </AuthUserProvider>
+        <Toaster /> {/* Place Toaster here */}
       </body>
     </html>
   );
